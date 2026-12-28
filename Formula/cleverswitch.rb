@@ -16,8 +16,8 @@ class Cleverswitch < Formula
   end
 
   resource "bleak" do
-    url "https://files.pythonhosted.org/packages/45/8a/5acbd4da6a5a301fab56ff6d6e9e6b6945e6e4a2d1d213898c21b1d3a19b/bleak-2.1.1.tar.gz"
-    sha256 "4600cc5852f2392ce886547e127623f188e689489c5946d422172adf80635cf9"
+    url "https://files.pythonhosted.org/packages/4d/f4/25642dbebe4d7aff3b36f95eae40c46a31f40b0f30f8c87b057456534ae3/bleak-3.1.0-py3-none-any.whl"
+    sha256 "3cb08e03039f6e477c276252540416b287d4e3de63a86732780ff93a2f6e73ef"
   end
 
   resource "pyobjc-core" do
