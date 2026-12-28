@@ -3,8 +3,8 @@ class Cleverswitch < Formula
 
   desc "Synchronize Logitech Easy-Switch host switching between keyboard and mouse"
   homepage "https://github.com/MikalaiBarysevich/CleverSwitch"
-  url "https://github.com/MikalaiBarysevich/CleverSwitch/archive/refs/tags/v2.3.0.tar.gz"
-  sha256 "1797444a2d107e5b2494a63043db4e6611aa0b497dc9edc0b83e84e911ec9336"
+  url "https://github.com/MikalaiBarysevich/CleverSwitch/archive/refs/tags/v2.3.11.tar.gz"
+  sha256 "42e4954208df2811a8f9c351baf151c02efba9c251f28c42993cb58ca1a920c9"
   license "GPL-3.0-or-later"
 
   depends_on "hidapi"
